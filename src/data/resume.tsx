@@ -8,64 +8,58 @@ export const DATA = {
   location: "Delhi, India",
   locationLink: "https://www.google.com/maps/place/Delhi",
   description:
-    "Full Stack Developer specializing in scalable SaaS platforms and real-time systems. Expert in MERN stack, PostgreSQL, Docker, CI/CD, and test-driven development. Delivered 9 production applications serving 300+ users with high-reliability architecture.",
+    "Full Stack Developer with 2+ years of experience building production-ready SaaS applications with React.js, Next.js, Node.js, Express.js, and MongoDB — expanding into AI-powered apps with Python, FastAPI, LLMs, and RAG.",
   summary:
-    "Full Stack Developer with 2+ years of experience building scalable SaaS platforms and production-ready web applications. Strong technical foundation in MERN stack with growing proficiency in PostgreSQL, Docker, and CI/CD pipelines. Delivered 9 live applications serving 300+ users, processing 100+ transactions reliably. Core competencies: Next.js, React.js, Node.js, Express.js, MongoDB, PostgreSQL, JWT authentication, role-based access control, Stripe/Postmark integrations, and test-driven development. Passionate about clean architecture, performance optimization, and shipping high-quality features in agile environments.",
+    "Full Stack Developer with 2+ years of experience building and deploying production-ready SaaS applications using React.js, Next.js, Node.js, Express.js, and MongoDB. Experienced in designing REST APIs, authentication, payment integrations, database optimization, and scalable application architecture. Currently expanding expertise in AI-powered application development, including Python, FastAPI, LLM integration, prompt engineering, RAG, and vector databases. Passionate about building intelligent applications by combining modern full-stack technologies with Generative AI.",
 
   avatarUrl: "/me.jpeg",
   resumeLink: "https://drive.google.com/file/d/1SBiZn-h6Pz6QDFDJsSoCDB6RLTLXwC5X/view?usp=sharing",
 
   skills: [
+    // AI / GenAI
+    "OpenAI API",
+    "LLM Integration",
+    "Prompt Engineering",
+    "Function Calling",
+    "RAG",
+    "Embeddings",
+    "Vector Search",
+    "ChromaDB",
+    "LangChain",
+    "LangGraph",
+    "AI Workflows & Dev Tools",
+
     // Frontend
-    "React.js 18",
-    "Next.js (SSR/SSG/App Router)",
+    "React.js",
+    "Next.js (App Router)",
     "TypeScript",
     "JavaScript (ES6+)",
     "Redux Toolkit",
     "Tailwind CSS",
-    "HTML5 & CSS3",
-    "Responsive Design",
-    "Web Accessibility",
 
-    // Backend
+    // Backend & APIs
     "Node.js",
     "Express.js",
-    "REST API Design",
-    "JWT Authentication",
-    "Role-Based Access Control (RBAC)",
-    "API Documentation (Swagger/OpenAPI)",
+    "REST APIs",
+    "JWT & RBAC",
+    "Stripe",
+    "Postmark",
 
-    // Database & Caching
-    "MongoDB (Mongoose)",
-    "MySQL",
+    // Databases & Caching
+    "MongoDB",
     "PostgreSQL",
-    "Redis (Caching & Sessions)",
-    "Database Optimization",
-    "Query Performance Analysis",
+    "MySQL",
+    "Redis",
 
-    // Testing (NEW)
-    "Jest (Unit Testing)",
-    "React Testing Library",
-    "API Testing",
-    "Test-Driven Development (TDD)",
-
-    // DevOps & Cloud
-    "Docker & Containerization",
-    "GitHub Actions (CI/CD)",
-    "AWS (S3, EC2, RDS)",
-    "Vercel Deployment",
-    "Environment Management",
-
-    // Payment & Email
-    "Stripe Integration",
-    "Postmark Email Service",
-
-    // Tools & Practices
-    "Git & GitHub",
-    "Agile/Scrum",
-    "Clean Architecture",
-    "Code Review & Collaboration",
-    "VS Code",
+    // DevOps, Cloud & Tools
+    "AWS",
+    "Docker",
+    "Git",
+    "GitHub Actions",
+    "Vercel",
+    "Postman",
+    "Swagger",
+    "Jest & Testing",
     "Figma",
   ],
 
@@ -103,14 +97,14 @@ export const DATA = {
     {
       company: "2DigitInnovations Pvt. Ltd.",
       href: "https://2digitinnovations.com",
-      badges: ["Full Stack", "SaaS", "Production"],
+      badges: ["Full Stack", "SaaS", "GenAI", "Production"],
       location: "Remote, India",
       title: "Full Stack Developer (MERN)",
       logoUrl: "/2digit.png",
       start: "Sep 2024",
       end: "Dec 2026",
       description:
-        "Built and deployed 9 production-ready full-stack applications serving 300+ active users. Key achievement: Beauty Salon SaaS platform — architected 3-tier system (admin dashboard, customer marketplace, REST API) with JWT auth, multi-tenant RBAC, Stripe payments, Postmark email infrastructure, processing 100+ transactions reliably. Additional projects: Forma Construction (200+ users, 50+ projects), Grocery e-commerce (real-time inventory), My Lodge rental platform (real-time availability). Technical impact: Optimized page load times 40% through lazy loading, code splitting, MongoDB indexing. Implemented Redis caching strategies. Used Stripe for secure payment processing. Shipped features in 2-week sprints using Git + GitHub. Collaborated with cross-functional teams (designers, PMs, stakeholders) across full product lifecycle.",
+        "Built and deployed 9 production-ready full-stack applications serving 300+ active users. Key achievement: Beauty Salon SaaS platform — architected 3-tier system (admin dashboard, customer marketplace, REST API) with JWT auth, multi-tenant RBAC, Stripe payments, Postmark email infrastructure, processing 100+ transactions reliably. AI & LLM integration: Integrated OpenAI API into production (LeadRescue AI) for automated, bilingual (English/Hindi) lead follow-up drafts and prompt-engineered workflows, and leveraged Claude and OpenAI developer tools to accelerate feature delivery, debugging, and code quality. Additional projects: Forma Construction (200+ users, 50+ projects), Grocery e-commerce (real-time inventory), My Lodge rental platform (real-time availability). Technical impact: Optimized page load times 40% through lazy loading, code splitting, MongoDB indexing, and Redis caching. Shipped features in 2-week sprints using Git + GitHub with cross-functional teams.",
     },
   ],
 
