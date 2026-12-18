@@ -4,7 +4,9 @@ import type { Metadata } from "next";
 import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
 import { ProjectCard } from "@/components/project-card";
+import { DashedBox } from "@/components/ui/dashed-box";
 import { SectionLabel } from "@/components/ui/section-label";
+import { CheckIcon } from "lucide-react";
 import { DATA } from "@/data/resume";
 import { SERVICES, relatedProjectsFor } from "@/data/services";
 
@@ -98,6 +100,45 @@ export default function ServiceDetailPage({
           className="max-w-2xl text-lg text-muted-foreground"
           text={service.description}
         />
+      </section>
+
+      <section className="space-y-4">
+        <BlurFade delay={BLUR_FADE_DELAY * 3.5}>
+          <SectionLabel>Service Details</SectionLabel>
+        </BlurFade>
+        <BlurFade delay={BLUR_FADE_DELAY * 3.8}>
+          <DashedBox className="space-y-4">
+            <div className="space-y-1">
+              <p className="font-mono text-xs uppercase tracking-wider text-muted-foreground">
+                Best For
+              </p>
+              <p className="text-sm text-foreground">{service.idealFor}</p>
+            </div>
+
+            <div className="space-y-2">
+              <p className="font-mono text-xs uppercase tracking-wider text-muted-foreground">
+                What&apos;s Included
+              </p>
+              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                {service.deliverables.map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-2 text-sm text-muted-foreground"
+                  >
+                    <CheckIcon className="mt-0.5 size-4 shrink-0 text-primary" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="border-t border-dashed border-border pt-3">
+              <p className="font-mono text-xs text-muted-foreground">
+                {service.pricingNote}
+              </p>
+            </div>
+          </DashedBox>
+        </BlurFade>
       </section>
 
       {projects.length > 0 && (
