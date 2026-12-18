@@ -108,7 +108,7 @@ export default function RootLayout({
         <ThemeProvider attribute="class" defaultTheme="dark">
           <TooltipProvider delayDuration={0}>
             <OfflineBanner />
-            <div className="mx-auto w-full max-w-4xl px-6 pt-8 pb-24 sm:py-12">
+            <div className="mx-auto w-full max-w-4xl px-4 pt-5 pb-20 sm:px-6 sm:py-12">
               <Navbar />
               {children}
               <Footer />

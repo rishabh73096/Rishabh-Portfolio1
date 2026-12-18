@@ -14,81 +14,51 @@ interface ServiceDef {
 
 const SERVICE_DEFS: readonly ServiceDef[] = [
   {
-    title: "Full Stack Web Development",
+    title: "Full Stack Web & SaaS Development",
     description:
-      "End-to-end web applications — from React/Next.js frontends to Node.js and Express.js APIs backed by MongoDB or PostgreSQL.",
-    keywords: ["Next.js", "React.js", "Node.js", "Express.js"],
+      "End-to-end web apps and multi-tenant SaaS platforms — React/Next.js frontends with Node.js APIs and MongoDB/PostgreSQL.",
+    keywords: ["SaaS", "multi-tenant", "Next.js", "Node.js"],
   },
   {
-    title: "React.js Development",
+    title: "E-commerce Store & Checkout",
     description:
-      "Component-driven, responsive UIs in React 18 with Redux Toolkit for state management.",
-    keywords: ["React.js", "Redux Toolkit"],
+      "Online stores with product catalogs, cart, real-time inventory tracking, and secure Stripe/payment gateway checkout.",
+    keywords: ["E-commerce", "e-commerce", "Stripe", "Payment Gateway"],
   },
   {
-    title: "Next.js Development",
+    title: "Custom CRM & Admin Dashboards",
     description:
-      "Server-rendered and statically-exported Next.js apps using the App Router — SEO-friendly, fast first paint.",
-    keywords: ["Next.js"],
+      "Admin panels and custom CRMs for managing leads, orders, bookings, staff roles, and live business analytics.",
+    keywords: ["CRM", "dashboard", "admin"],
   },
   {
-    title: "Node.js Backend Development",
+    title: "Booking & Lead Follow-up Systems",
     description:
-      "REST APIs and services in Node.js/Express.js with JWT authentication and role-based access control.",
-    keywords: ["Node.js", "Express.js", "JWT"],
+      "Service booking portals and automated lead-capture/follow-up tools that turn enquiries into confirmed jobs.",
+    keywords: ["Booking", "booking", "Lead", "Follow-up"],
   },
   {
-    title: "SaaS Development",
+    title: "Business Websites & Landing Pages",
     description:
-      "Multi-tenant SaaS platforms — admin dashboards, customer-facing apps, and the API layer connecting them.",
-    keywords: ["SaaS", "multi-tenant"],
+      "Fast, mobile-first brand websites and high-converting landing pages tailored for startups and local businesses.",
+    keywords: ["Landing", "Website", "Storefront", "Responsive"],
   },
   {
-    title: "E-commerce Development",
+    title: "AI Automation & API Integrations",
     description:
-      "Storefronts with cart, checkout, inventory tracking, and secure payment flows.",
-    keywords: ["E-commerce", "e-commerce"],
+      "AI-drafted workflows, transactional email (Postmark), payment webhooks, and third-party API integrations.",
+    keywords: ["AI", "Postmark", "Stripe", "REST API"],
   },
   {
-    title: "Dashboard & Admin Panel Development",
+    title: "SEO Optimization (Technical & On-Page)",
     description:
-      "Internal tools and admin panels for managing orders, users, bookings, and business data in real time.",
-    keywords: ["dashboard", "admin"],
+      "Technical SEO, structured data (JSON-LD), sitemaps, meta tags, and Core Web Vitals tuning to rank higher on Google.",
+    keywords: ["Next.js", "Static", "Optimized"],
   },
   {
-    title: "CRM Development",
+    title: "Social Media Management",
     description:
-      "Custom CRM systems — leads, pipelines, follow-ups, customers, orders and reporting dashboards for e-commerce, salon and service businesses.",
-    keywords: ["CRM"],
-  },
-  {
-    title: "Payment Gateway Integration",
-    description:
-      "Stripe payment intents, webhook-based confirmation, and idempotent transaction handling.",
-    keywords: ["Stripe"],
-  },
-  {
-    title: "Third-Party API Integration",
-    description:
-      "Wiring up transactional email (Postmark), payments, and other external services into an existing product.",
-    keywords: ["Postmark", "Payment Gateway"],
-  },
-  {
-    title: "Database Design (MongoDB & PostgreSQL)",
-    description:
-      "Schema design, indexing, and query optimization — including Redis caching for high-traffic reads.",
-    keywords: ["MongoDB", "PostgreSQL", "Redis", "Mongoose"],
-  },
-  {
-    title: "Website Performance Optimization",
-    description:
-      "Lazy loading, code splitting, image optimization, and query tuning to cut load times.",
-    keywords: ["Redis (Inventory cache)", "aggregation", "indexing", "Optimized"],
-  },
-  {
-    title: "Bug Fixing & Feature Development",
-    description:
-      "Picking up an existing codebase, shipping new features, and fixing production issues without breaking what already works.",
+      "Content strategy, regular posting, brand positioning, and audience growth across LinkedIn, Instagram, and X.",
     keywords: [],
   },
 ];

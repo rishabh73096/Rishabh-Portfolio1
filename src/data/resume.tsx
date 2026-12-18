@@ -13,7 +13,7 @@ export const DATA = {
     "Full Stack Developer with 2+ years of experience building scalable SaaS platforms and production-ready web applications. Strong technical foundation in MERN stack with growing proficiency in PostgreSQL, Docker, and CI/CD pipelines. Delivered 9 live applications serving 300+ users, processing 100+ transactions reliably. Core competencies: Next.js, React.js, Node.js, Express.js, MongoDB, PostgreSQL, JWT authentication, role-based access control, Stripe/Postmark integrations, and test-driven development. Passionate about clean architecture, performance optimization, and shipping high-quality features in agile environments.",
 
   avatarUrl: "/me.jpeg",
-  resumeLink: "https://drive.google.com/file/d/1hFz-PKViLS-nFVTR4PdOKxk6xgCIaPcK/view?usp=sharing",
+  resumeLink: "https://drive.google.com/file/d/1SBiZn-h6Pz6QDFDJsSoCDB6RLTLXwC5X/view?usp=sharing",
 
   skills: [
     // Frontend
@@ -108,7 +108,7 @@ export const DATA = {
       title: "Full Stack Developer (MERN)",
       logoUrl: "/2digit.png",
       start: "Sep 2024",
-      end: "Present",
+      end: "Dec 2026",
       description:
         "Built and deployed 9 production-ready full-stack applications serving 300+ active users. Key achievement: Beauty Salon SaaS platform — architected 3-tier system (admin dashboard, customer marketplace, REST API) with JWT auth, multi-tenant RBAC, Stripe payments, Postmark email infrastructure, processing 100+ transactions reliably. Additional projects: Forma Construction (200+ users, 50+ projects), Grocery e-commerce (real-time inventory), My Lodge rental platform (real-time availability). Technical impact: Optimized page load times 40% through lazy loading, code splitting, MongoDB indexing. Implemented Redis caching strategies. Used Stripe for secure payment processing. Shipped features in 2-week sprints using Git + GitHub. Collaborated with cross-functional teams (designers, PMs, stakeholders) across full product lifecycle.",
     },
@@ -137,7 +137,7 @@ export const DATA = {
     {
       title: "Grocery Pickup Store",
       href: "https://www.bachhoahouston.com/",
-      dates: "Sep 2024 - Oct 2024",
+      dates: "Sep 2024 - Jan 2025",
       active: false,
       shortDescription:
         "E-commerce platform processing live customer orders. Challenge: inventory consistency across cart/checkout (prevent overselling). Solution: Optimistic updates + server validation + Redis stock cache. Achieved 99.2% transaction success rate.",
@@ -163,7 +163,7 @@ export const DATA = {
     {
       title: "Forma Construction",
       href: "https://forma-web-seven.vercel.app/",
-      dates: "Nov 2024 - Dec 2024",
+      dates: "Nov 2024 - Mar 2025",
       active: false,
       shortDescription:
         "B2B construction platform serving 200+ users across 50+ active projects. Challenge: hierarchical RBAC (Admin > Organization Manager > Project Lead > Member) with document-level permissions. Reduced list API response time from 2.1s → 280ms via aggregation pipeline.",
@@ -189,7 +189,7 @@ export const DATA = {
     {
       title: "My Lodge",
       href: "https://www.mylodge.cloud/",
-      dates: "Dec 2024 - Jan 2025",
+      dates: "Dec 2024 - Apr 2025",
       active: false,
       shortDescription:
         "Rental marketplace with dual-user experience (guests/hosts). Challenge: real-time booking availability across distributed system. Solution: Calendar bitmap algorithm + MongoDB TTL indexes for efficient date range queries. Supporting 50+ properties with 99.5% uptime.",
@@ -213,7 +213,7 @@ export const DATA = {
     {
       title: "Hariir - Job Portal",
       href: "https://hariir-web.vercel.app/",
-      dates: "Jan 2025 - Feb 2025",
+      dates: "Jan 2025 - May 2025",
       active: false,
       shortDescription:
         "Professional social platform connecting job seekers, companies, and recruiters. Features profile management, job listings, company profiles, and networking capabilities. Built with role-based access control for seamless job discovery and hiring workflows with secure authentication.",
@@ -235,7 +235,7 @@ export const DATA = {
     {
       title: "Double Bay Website",
       href: "https://double-bay-website.vercel.app/",
-      dates: "Feb 2025 - Mar 2025",
+      dates: "Feb 2025 - Jun 2025",
       active: false,
       shortDescription:
         "E-commerce platform for beauty products and salon services with integrated Stripe payments. Implemented JWT authentication, role-based access control, and real-time service booking system for seamless customer experience.",
@@ -258,7 +258,7 @@ export const DATA = {
     {
       title: "Canada Halal Website",
       href: "https://caneda-halal-register.vercel.app/",
-      dates: "Mar 2025 - Apr 2025",
+      dates: "Mar 2025 - Jul 2025",
       active: false,
       shortDescription:
         "Specialized halal product registration and management platform for Canadian market. Built with secure user authentication and role-based access for vendors, certifiers, and consumers.",
@@ -280,7 +280,7 @@ export const DATA = {
     {
       title: "Alagare - Bus Booking Landing Page",
       href: "https://alagare-landingpage.vercel.app/",
-      dates: "Apr 2025 - May 2025",
+      dates: "Apr 2025 - Aug 2025",
       active: false,
       shortDescription:
         "Professional landing page for bus booking service with integrated reservation system. Features responsive design, service showcase, and direct booking integration.",
@@ -299,7 +299,7 @@ export const DATA = {
     {
       title: "Bok A Korning - Booking Platform Landing",
       href: "https://www.bokakorning.online/",
-      dates: "May 2025 - Jun 2025",
+      dates: "May 2025 - Sep 2025",
       active: false,
       shortDescription:
         "Professional booking platform landing page with service discovery and instant reservation capabilities. Optimized for user engagement and conversion with modern design.",
@@ -318,8 +318,8 @@ export const DATA = {
     {
       title: "Beauty Salon — Full-Stack SaaS Platform for Beauty & Wellness Businesses",
       href: "https://cleverclee-for-consumer.vercel.app/",
-      dates: "Apr 2026 - Present",
-      active: true,
+      dates: "Apr 2026 - Aug 2026",
+      active: false,
       shortDescription:
         "Multi-tenant SaaS platform for beauty/wellness businesses, shipped as 3 live surfaces — consumer website, customer booking app, and admin dashboard. Technical challenge: managing concurrent booking updates across 4+ role types with real-time state sync. Solution: Redis-backed slot locking + Redux optimistic updates. Processing 100+ monthly transactions with 99.8% reliability.",
       description:
@@ -356,7 +356,7 @@ export const DATA = {
     {
       title: "Tobaline — Sustainable Luxury Fashion E-Commerce",
       href: "https://www.tobaline.com/",
-      dates: "Jun 2026 - Aug 2026",
+      dates: "Jun 2026 - Oct 2026",
       active: false,
       shortDescription:
         "Multi-language (AR/EN) e-commerce platform for a sustainable silk & textile brand. Statically-exported Next.js storefront with collection browsing, cart, and order history, built for a Middle-East-facing audience with full RTL-ready localization.",
@@ -378,8 +378,8 @@ export const DATA = {
     {
       title: "LeadRescue AI — Lead Follow-up SaaS for Service Businesses",
       href: "https://lead-rescue-ai-two.vercel.app/",
-      dates: "Oct 2026 - Present",
-      active: true,
+      dates: "Oct 2026 - Feb 2027",
+      active: false,
       shortDescription:
         "SaaS that helps cleaning companies and small service teams track every lead, get AI-drafted replies in English and Hindi, and see exactly who needs a follow-up today. Includes a live dashboard with pipeline stages, follow-up reminders, and lead import. Drafts and reminders only — the user stays in control of every message.",
       description:
@@ -403,7 +403,7 @@ export const DATA = {
     {
       title: "Smithridge — E-commerce CRM & Admin Dashboard",
       href: "https://smith-ecom-admin.vercel.app/",
-      dates: "Sep 2026 - Oct 2026",
+      dates: "Sep 2026 - Jan 2027",
       active: false,
       shortDescription:
         "Full-stack e-commerce CRM and admin dashboard for managing orders, shipping, products, inventory, customers, subscribers, discounts and customer queries — with revenue, order and customer KPIs, sales overview charts and orders-by-status breakdown.",
@@ -429,8 +429,8 @@ export const DATA = {
     {
       title: "LeadRescue CRM — Lead & Pipeline Management Dashboard",
       href: "https://lead-rescue-ai-two.vercel.app/",
-      dates: "Oct 2026 - Present",
-      active: true,
+      dates: "Oct 2026 - Feb 2027",
+      active: false,
       shortDescription:
         "Lead-tracking CRM dashboard for service businesses: open leads, needs-attention count, pipeline value, win rate, new-leads trend, pipeline-by-stage, follow-ups and AI-drafted replies, with owner/team roles.",
       description:
@@ -454,8 +454,8 @@ export const DATA = {
     {
       title: "USAMarket.AI — AI-Powered Multi-Category Marketplace",
       href: "https://usa-market-ai-website.vercel.app/",
-      dates: "Oct 2026 - Present",
-      active: true,
+      dates: "Oct 2026 - Feb 2027",
+      active: false,
       shortDescription:
         "OLX-style multi-category marketplace for vehicles, properties, businesses, products, parts and financing, with single-seller and multi-seller support. Features Amy, an AI chatbot assistant that understands natural-language requests and suggests matching listings.",
       description:
@@ -481,8 +481,8 @@ export const DATA = {
     {
       title: "Bitinda Express — Delivery Platform CRM & Admin Dashboard",
       href: "https://main.d1po7jvexd3dol.amplifyapp.com/",
-      dates: "Oct 2026 - Present",
-      active: true,
+      dates: "Oct 2026 - Feb 2027",
+      active: false,
       shortDescription:
         "Delivery platform CRM and admin dashboard for sending packages from one location to another, tying together a customer booking app, a driver app and an admin panel with shipment tracking, rates, payments and driver payouts.",
       description:
@@ -509,7 +509,7 @@ export const DATA = {
     {
       title: "Lotusss Infra — Real Estate CMS & Enquiry CRM Admin Panel",
       href: "https://admin.lotusssinfra.com/",
-      dates: "Jul 2026 - Oct 2026",
+      dates: "Jul 2026 - Nov 2026",
       active: false,
       shortDescription:
         "Admin panel and enquiry CRM for a real-estate developer's website: manage residential and commercial projects, gallery, blog, hero banners and site content, and track contact enquiries by type and status.",
@@ -533,7 +533,7 @@ export const DATA = {
     {
       title: "Double Bay — E-commerce Admin CRM Dashboard",
       href: "https://double-bay-admin.vercel.app/",
-      dates: "May 2026 - Aug 2026",
+      dates: "May 2026 - Sep 2026",
       active: false,
       shortDescription:
         "Full-stack e-commerce admin CRM for Double Bay Cosmeceuticals: orders, products, inventory, purchase orders, customers, queries, marketing, discounts and revenue analytics in one dashboard.",
@@ -559,8 +559,8 @@ export const DATA = {
     {
       title: "BokaKorning — Driving School Admin CRM Dashboard",
       href: "https://admin.bokakorning.online/",
-      dates: "Jan 2026 - Oct 2026",
-      active: true,
+      dates: "Jan 2026 - May 2026",
+      active: false,
       shortDescription:
         "Admin CRM for a driving-school booking platform: manage students, instructors, lesson bookings, courses, combo packages and wallet balances with live operations and weekly booking analytics.",
       description:

@@ -70,7 +70,7 @@ const profilePageJsonLd = {
 
 export default function Page() {
   return (
-    <main className="flex flex-col min-h-[100dvh] space-y-10">
+    <main className="flex flex-col min-h-[100dvh] space-y-7 sm:space-y-10">
       <script
         type="application/ld+json"
         // eslint-disable-next-line react/no-danger
@@ -135,7 +135,7 @@ export default function Page() {
         </div>
       </section>
       <section id="about">
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-3 sm:gap-4">
           <BlurFade delay={BLUR_FADE_DELAY * 3}>
             <SectionLabel>About</SectionLabel>
           </BlurFade>
@@ -149,7 +149,7 @@ export default function Page() {
         </div>
       </section>
       <section id="work">
-        <div className="flex min-h-0 flex-col gap-y-4">
+        <div className="flex min-h-0 flex-col gap-y-3 sm:gap-y-4">
           <BlurFade delay={BLUR_FADE_DELAY * 5}>
             <SectionLabel>Work Experience</SectionLabel>
           </BlurFade>
@@ -159,7 +159,7 @@ export default function Page() {
                 <TimelineItem
                   key={work.company}
                   isLast={id === DATA.work.length - 1}
-                  active={work.end === "Present"}
+                  active={String(work.end) === "Present"}
                 >
                   <ResumeCard
                     logoUrl={work.logoUrl}
@@ -170,7 +170,7 @@ export default function Page() {
                     badges={work.badges}
                     period={`${work.start} - ${work.end ?? "Present"}`}
                     description={work.description}
-                    active={work.end === "Present"}
+                    active={String(work.end) === "Present"}
                   />
                 </TimelineItem>
               ))}
@@ -179,7 +179,7 @@ export default function Page() {
         </div>
       </section>
       <section id="education">
-        <div className="flex min-h-0 flex-col gap-y-4">
+        <div className="flex min-h-0 flex-col gap-y-3 sm:gap-y-4">
           <BlurFade delay={BLUR_FADE_DELAY * 7}>
             <SectionLabel>Education</SectionLabel>
           </BlurFade>
@@ -205,7 +205,7 @@ export default function Page() {
         </div>
       </section>
       <section id="skills">
-        <div className="flex min-h-0 flex-col gap-y-4">
+        <div className="flex min-h-0 flex-col gap-y-3 sm:gap-y-4">
           <BlurFade delay={BLUR_FADE_DELAY * 9}>
             <SectionLabel>My Skills</SectionLabel>
           </BlurFade>
@@ -221,7 +221,7 @@ export default function Page() {
         </div>
       </section>
       <section id="services">
-        <div className="flex min-h-0 flex-col gap-y-4">
+        <div className="flex min-h-0 flex-col gap-y-3 sm:gap-y-4">
           <BlurFade delay={BLUR_FADE_DELAY * 9.7}>
             <SectionLabel>Services</SectionLabel>
           </BlurFade>
