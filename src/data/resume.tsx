@@ -101,10 +101,10 @@ export const DATA = {
       location: "Remote, India",
       title: "Full Stack Developer (MERN)",
       logoUrl: "/2digit.png",
-      start: "Sep 2024",
+      start: "Jan 2025",
       end: "Dec 2026",
       description:
-        "Built and deployed 9 production-ready full-stack applications serving 300+ active users. Key achievement: Beauty Salon SaaS platform — architected 3-tier system (admin dashboard, customer marketplace, REST API) with JWT auth, multi-tenant RBAC, Stripe payments, Postmark email infrastructure, processing 100+ transactions reliably. AI & LLM integration: Integrated OpenAI API into production (LeadRescue AI) for automated, bilingual (English/Hindi) lead follow-up drafts and prompt-engineered workflows, and leveraged Claude and OpenAI developer tools to accelerate feature delivery, debugging, and code quality. Additional projects: Forma Construction (200+ users, 50+ projects), Grocery e-commerce (real-time inventory), My Lodge rental platform (real-time availability). Technical impact: Optimized page load times 40% through lazy loading, code splitting, MongoDB indexing, and Redis caching. Shipped features in 2-week sprints using Git + GitHub with cross-functional teams.",
+        "Built and deployed 9 production-ready full-stack applications serving 300+ active users. Key achievement: Beauty Salon SaaS platform — architected 3-tier system (admin dashboard, customer marketplace, REST API) with JWT auth, multi-tenant RBAC, Stripe payments, Postmark email infrastructure, processing 100+ transactions reliably. Additional projects: Forma Construction (200+ users, 50+ projects), Grocery e-commerce (real-time inventory), My Lodge rental platform (real-time availability), and LeadRescue AI (integrated OpenAI API for automated lead follow-up drafts). Technical impact: Optimized page load times 40% through lazy loading, code splitting, MongoDB indexing, and Redis caching, while leveraging AI dev tools (Claude, OpenAI) to ship features faster in 2-week sprints using Git + GitHub.",
     },
   ],
 
@@ -131,7 +131,7 @@ export const DATA = {
     {
       title: "Grocery Pickup Store",
       href: "https://www.bachhoahouston.com/",
-      dates: "Sep 2024 - Jan 2025",
+      dates: "Jan 2025 - May 2025",
       active: false,
       shortDescription:
         "E-commerce platform processing live customer orders. Challenge: inventory consistency across cart/checkout (prevent overselling). Solution: Optimistic updates + server validation + Redis stock cache. Achieved 99.2% transaction success rate.",
@@ -157,7 +157,7 @@ export const DATA = {
     {
       title: "Forma Construction",
       href: "https://forma-web-seven.vercel.app/",
-      dates: "Nov 2024 - Mar 2025",
+      dates: "Feb 2025 - Jun 2025",
       active: false,
       shortDescription:
         "B2B construction platform serving 200+ users across 50+ active projects. Challenge: hierarchical RBAC (Admin > Organization Manager > Project Lead > Member) with document-level permissions. Reduced list API response time from 2.1s → 280ms via aggregation pipeline.",
@@ -183,7 +183,7 @@ export const DATA = {
     {
       title: "My Lodge",
       href: "https://www.mylodge.cloud/",
-      dates: "Dec 2024 - Apr 2025",
+      dates: "Mar 2025 - Jul 2025",
       active: false,
       shortDescription:
         "Rental marketplace with dual-user experience (guests/hosts). Challenge: real-time booking availability across distributed system. Solution: Calendar bitmap algorithm + MongoDB TTL indexes for efficient date range queries. Supporting 50+ properties with 99.5% uptime.",
