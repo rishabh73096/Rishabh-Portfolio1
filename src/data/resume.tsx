@@ -13,7 +13,7 @@ export const DATA = {
     "Full Stack Developer with 2+ years of experience building and deploying production-ready SaaS applications using React.js, Next.js, Node.js, Express.js, and MongoDB. Experienced in designing REST APIs, authentication, payment integrations, database optimization, and scalable application architecture. Currently expanding expertise in AI-powered application development, including Python, FastAPI, LLM integration, prompt engineering, RAG, and vector databases. Passionate about building intelligent applications by combining modern full-stack technologies with Generative AI.",
 
   avatarUrl: "/me.jpeg",
-  resumeLink: "https://drive.google.com/file/d/1SBiZn-h6Pz6QDFDJsSoCDB6RLTLXwC5X/view?usp=sharing",
+  resumeLink: "https://drive.google.com/file/d/1-oH3rv4fbPiT770muo_Un6gK2rSdUSQ6/view?usp=sharing",
 
   skills: [
     // AI / GenAI
