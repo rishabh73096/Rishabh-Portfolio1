@@ -129,6 +129,29 @@ export const DATA = {
 
   projects: [
     {
+      title: "AI Document Assistant — RAG-Based AI Chat Application",
+      href: "https://ai-support-rose.vercel.app/",
+      dates: "Aug 2026 - Dec 2026",
+      active: false,
+      shortDescription:
+        "RAG-based AI document assistant & support desk built with React.js, Node.js, and Gemini API. Users upload documents and ask context-aware questions with document-grounded responses and conversation context management.",
+      description:
+        "Built an AI-powered document assistant using React.js and Node.js, enabling users to upload documents and ask context-aware questions based on document content using the Gemini API. Implemented conversation context management and document-grounded response handling to maintain chat continuity and restrict AI responses to uploaded document content, reducing unrelated or out-of-scope answers.",
+      technologies: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "Gemini API",
+        "LLM Integration",
+        "RAG",
+        "Context Management",
+      ],
+      links: [],
+      image: "/images/ai-document-assistant.jpg",
+      imageFit: "contain",
+      video: "",
+    },
+    {
       title: "Grocery Pickup Store",
       href: "https://www.bachhoahouston.com/",
       dates: "Jan 2025 - May 2025",
